@@ -10,24 +10,21 @@ Welcome to the Pulltorefresh_Swift wiki!
 
 `p = PullToRefreshControl(scrollView: tableView).addGifHeader(config: { (gifHeader) in`
             `gifHeader.gifFrame = CGRect(x: 40, y: 20, width: 100, height: 60)`
-            
             `var imgArr = [UIImage]()`
             `for i in 1...8 {`
                 `imgArr.append(UIImage(named: "timg\(i)")!)`
             `}`
             `gifHeader.setImgArr(state: .pulling, imgs: imgArr)`
-            
             `gifHeader.setImgArr(state: .refreshing, imgs: imgArr, animationTime: 2.0)`
         `}).addGifFooter(config: { (gifFooter) in`
             `let url = Bundle.main.url(forResource: "luufy", withExtension: "gif")`
             `let data = try! Data(contentsOf: url!)`
             `gifFooter.setGifData(state: .pulling, gifData: data)`
-            
             `let url1 = Bundle.main.url(forResource: "timg", withExtension: "gif")`
             `let data1 = try! Data(contentsOf: url1!)`
             `gifFooter.setGifData(state: .refreshing, gifData: data1)`
-            
         `})`
+
 
 其中：setImgArr(state: .refreshing, imgs: imgArr, animationTime: 2.0)， 在拉动过程中，设置animationTime就是自动播放，不设置的话，就根据进度播放对应的图片数组的图片
 
