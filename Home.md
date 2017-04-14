@@ -8,6 +8,8 @@ Welcome to the Pulltorefresh_Swift wiki!
 
 ![](https://github.com/yqwanwu/Pulltorefresh_Swift/blob/master/Pulltorefresh_Swift/default.gif)
 
+
+ps:用不来这个，就不调样式了
 `p = PullToRefreshControl(scrollView: tableView).addGifHeader(config: { (gifHeader) in`
             `gifHeader.gifFrame = CGRect(x: 40, y: 20, width: 100, height: 60)`
             `var imgArr = [UIImage]()`
@@ -23,8 +25,8 @@ Welcome to the Pulltorefresh_Swift wiki!
             `let url1 = Bundle.main.url(forResource: "timg", withExtension: "gif")`
             `let data1 = try! Data(contentsOf: url1!)`
             `gifFooter.setGifData(state: .refreshing, gifData: data1)`
+            
         `})`
-
 
 其中：setImgArr(state: .refreshing, imgs: imgArr, animationTime: 2.0)， 在拉动过程中，设置animationTime就是自动播放，不设置的话，就根据进度播放对应的图片数组的图片
 
